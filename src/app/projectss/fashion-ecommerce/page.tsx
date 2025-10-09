@@ -28,7 +28,7 @@ export default function FashionEcommerce() {
 
       <ProjectGallery
         images={[
-          { src: "/ECOM-1.png", alt: "Home Page UI" },
+          { src: "/ecom1.png", alt: "Home Page UI" },
           { src: "/ecom2.png", alt: "Product Grid" },
           { src: "/ecom3.png", alt: "Product Details" },
           { src: "/ecom4.png", alt: "Cart Page" },

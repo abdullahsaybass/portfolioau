@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Navbar from "@/app/component/Navbar"
 import Hero from '@/app/component/hero'
 import MyAdvantages from "./component/myadvantage";
