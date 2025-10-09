@@ -16,7 +16,7 @@ export default function ProjectGallery({ images }: { images: GalleryImage[] }) {
         <div className="text-center mb-16">
           <h2 className="text-[50px] font-medium mb-4">Project Gallery</h2>
           <p className="text-gray-400 text-[20px] max-w-2xl mx-auto">
-            A showcase of the project's key visuals — crafted with precision, creativity, and a focus on seamless user experience.
+            A showcase of the project&apos;s key visuals — crafted with precision, creativity, and a focus on seamless user experience.
           </p>
         </div>
 

@@ -1,4 +1,4 @@
-import Image from "next/image";
+
 import Navbar from "@/app/component/Navbar";
 import ProjectTemplate from "@/app/component/Project/projectheader";
 import ProjectGallery from "@/app/component/Project/projectgallery";

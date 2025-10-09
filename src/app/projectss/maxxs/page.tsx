@@ -1,8 +1,7 @@
-import Image from "next/image";
+
 import Navbar from "@/app/component/Navbar"
 import ProjectTemplate from "@/app/component/Project/projectheader"
-import ProjectGallery from "@/app/component/Project/projectgallery";
-import DesignProcess from "@/app/component/Project/projectimages"
+
 import Footer from "@/app/component/footer";
 
 export default function Maxxs() {
