@@ -4,10 +4,10 @@ import React, { useState } from "react";
 
 const categories = [
   "All",
-  "Mobile App",
+  "React",
   "Dashboard",
   "Website",
-  "WordPress",
+  "Tailwind",
   "Html/Css",
 ];
 
@@ -17,23 +17,23 @@ const projects = [
     title: "E-Commerce Website",
     subtitle: "UI/UX Design",
     category: "Website",
-    image: "/1.png",
-    link: "#",
+    image: "/ecomh.png",
+    link: "http://localhost:3000/projectss/fashion-ecommerce",
   },
   {
     id: 2,
-    title: "Gemini AI Clone",
+    title: "Coding Platform",
     subtitle: "UI/UX Design",
     category: "Website",
-    image: "/2.png",
-    link: "#",
+    image: "/dc5.png",
+    link: "http://localhost:3000/projectss/gemini-ai",
   },
   {
     id: 3,
     title: "Resume Checker",
     subtitle: "UI/UX Design",
     category: "Website",
-    image: "/3.png",
+    image: "/re9.png",
     link: "#",
   },
   {
@@ -41,33 +41,10 @@ const projects = [
     title: "Food App",
     subtitle: "Mobile App / Dashboard",
     category: "Mobile App",
-    image: "/4.png",
-    link: "#",
+    image: "/fd4.png",
+    link: "http://localhost:3000/projectss/food",
   },
-  {
-    id: 5,
-    title: "Yoon Clone",
-    subtitle: "UI/UX Design",
-    category: "Website",
-    image: "/5.png",
-    link: "#",
-  },
-  {
-    id: 6,
-    title: "Fashion E-Commerce",
-    subtitle: "UI/UX Design",
-    category: "Website",
-    image: "/6.png",
-    link: "#",
-  },
-  {
-    id: 7,
-    title: "E-Commerce App",
-    subtitle: "Mobile App",
-    category: "Mobile App",
-    image: "/7.png",
-    link: "#",
-  },
+  
 ];
 
 export default function PortfolioSection() {

@@ -29,7 +29,7 @@ export default function ExperienceJourney() {
         <div className="relative w-full md:w-[40%] flex items-center justify-center bg-[#0b0e16]">
           <div className="relative w-[85%] h-[600px] rounded-2xl overflow-hidden border border-[rgba(255,255,255,0.08)] shadow-lg">
             <Image
-              src="/1.png"
+              src="/education.png"
               alt="Certificate"
               fill
               className="object-cover object-center brightness-90"
